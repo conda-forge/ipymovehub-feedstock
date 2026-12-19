@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.4.0"
+  version: "0.5.0"
 
 package:
   name: ipymovehub
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/i/ipymovehub/ipymovehub-${{ version }}.tar.gz
-  sha256: 2d1430a0bb79fa7fe4e81bfbd4e3c290260a373d1be42753e763f1e184a12667
+  sha256: 4f5a56c68ab3273cabe5718f55c5ae284080a9eba7ac1e70818c835f1276a444
 
 build:
   number: 0
